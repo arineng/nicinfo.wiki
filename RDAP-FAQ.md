@@ -21,3 +21,7 @@ A bootstrap server is a special type of RDAP server for aiding clients in the pr
 ### Can I operate my own bootstrap server?
 
 Yes. The ARIN bootstrap server is open sourced and can be found here: https://github.com/arinlabs/rdap_bootstrap_server.
+
+### What are bootstrap files?
+
+Bootstrap files are JSON files specified in [RFC 7484](http://tools.ietf.org/html/rfc7484). IANA publishes these files:  [Autonomous System Numbers](http://data.iana.org/rdap/asn.json), [IPv4 Allocations](http://data.iana.org/rdap/ipv4.json), [IPv6 Allocations](http://data.iana.org/rdap/ipv6.json), and  [Domain Registries](http://data.iana.org/rdap/dns.json).
