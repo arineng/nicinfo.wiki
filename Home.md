@@ -14,4 +14,14 @@ the RIRs will soon move their RDAP pilot services into production. LACNIC is the
 registry to have deployed RDAP, APNIC has already declared their service production ready, and ARIN’s
 production deployment of RDAP is scheduled for late June of this year.
 
-# Further Information
+# Further Reading
+
+1. The RFCs
+  * [RFC 7480](http://tools.ietf.org/html/rfc7480) "HTTP Usage in the Registration Data Access Protocol (RDAP)"
+  * [RFC 7481](http://tools.ietf.org/html/rfc7481) "Security Services for the Registration Data Access Protocol (RDAP)"
+  * [RFC 7482](http://tools.ietf.org/html/rfc7482) "Registration Data Access Protocol (RDAP) Query Format"
+  * [RFC 7483](http://tools.ietf.org/html/rfc7483) "JSON Responses for the Registration Data Access Protocol (RDAP)"
+  * [RFC 7484](http://tools.ietf.org/html/rfc7484) "Finding the Authoritative Registration Data (RDAP) Service"
+  * [RFC 7485](http://tools.ietf.org/html/rfc7485) "Inventory and Analysis of WHOIS Registration Objects"
+2. FAQs
+  * [RDAP FAQ](https://github.com/arinlabs/nicinfo/wiki/RDAP%20FAQ)
