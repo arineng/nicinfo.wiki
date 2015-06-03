@@ -25,3 +25,4 @@ production deployment of RDAP is scheduled for late June of this year.
   * [RFC 7485](http://tools.ietf.org/html/rfc7485) "Inventory and Analysis of WHOIS Registration Objects"
 2. FAQs
   * [RDAP FAQ](RDAP%20FAQ)
+  * [NicInfo FAQ](NicInfo%20FAQ)
