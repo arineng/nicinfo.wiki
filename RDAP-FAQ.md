@@ -1,4 +1,4 @@
-**Q. What is RDAP?**
+### Q. What is RDAP?
 
 A. RDAP stands for Registration Data Access Protocol. It is a specification from the Internet Engineering Task Force (IETF) designed as a replacement for Whois data services for Domain Name Registries (DNRs) and Regional Internet Registries (RIRs).  RDAP is specified in RFCs 7480, 7481, 7482, 7483, 7484, and 7485.
 
