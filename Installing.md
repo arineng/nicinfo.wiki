@@ -12,3 +12,21 @@ and you may wish to update them from time to time: `nicinfo --iana -V`
 ## As Source from Git
 
 Follow the instructions [here](Building-and-Testing)
+
+# On MacOS
+
+MacOS comes with a version Ruby that is bound to a very old version of OpenSSL, and that old version of OpenSSL will prevent connecting to RDAP servers using TLS 1.2 or higher. To update to a version of Ruby compiled against a viable version of OpenSSL, use the [Mac Homebrew](https://brew.sh/) project: `brew install ruby`.
+
+Once you have a correct version of Ruby on your Mac, you can install NicInfo as a gem: `gem install nicinfo`.
+
+# On Windows
+
+For Windows 10 Pro users, Ruby can be installed using the Linux subsystem. Simply install it with `apt install ruby`. Then installed NicInfo as a gem: `gem install nicinfo`.
+
+Other Windows system may use [RubyInstaller](https://rubyinstaller.org/).
+
+# On Linux / Unix system with older versions of Ruby
+
+Many Ruby managers exist to aid older Linux and Unix systems with the installation of multiple rubies. See the Ruby installation page [here](https://www.ruby-lang.org/en/documentation/installation/#managers).
+
+RedHat and CentOS distributions also have the Software Collections Libraries (SCL). More information on that is [here](https://wiki.centos.org/AdditionalResources/Repositories/SCL).
