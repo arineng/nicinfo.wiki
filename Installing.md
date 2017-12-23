@@ -11,4 +11,4 @@ and you may wish to update them from time to time: `nicinfo --iana -V`
 
 ## As Source from Git
 
-Follow the instructions [here](building_and_testing)
+Follow the instructions [here](Building-and-Testing)
