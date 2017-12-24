@@ -4,6 +4,8 @@
 
 The best way to get NicInfo is as a Ruby gem. To do so, issue the following command: `gem install nicinfo`
 
+The gem install might take a few seconds building documentation, but don't worry. If that waiting is just unbearable, use this command to install without the documentation: `gem install nicinfo --no-ri --no-rdoc`
+
 Once it is installed, try `nicinfo -h`
 
 NicInfo ships with a set of RDAP bootstrap files from the IANA. However, these files are always changing,
