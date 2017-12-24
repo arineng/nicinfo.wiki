@@ -39,3 +39,7 @@ Alternatively, you can try installing a version of Ruby compiled against a moder
 ### How do I find the right RDAP server? What is bootstrapping?
 
 NicInfo finds the right RDAP server to query using a process known as bootstrapping ([more info here](RDAP-FAQ)). By default, NicInfo uses the bootstrap files provided by IANA. A set of these files ships with NicInfo, and they can be updated by issuing the command `nicinfo --iana`. As of version 1.3.0, NicInfo will automatically download new bootstrap files upon installation and from time to time.
+
+### The Gem install seems to hang on RI documentation
+
+That happens when Ruby attempts to build RI documentation for large code bases. It's normal and generally only takes about 30 seconds. If it really bugs you, you can have the gem installed without documentation: `gem install nicinfo --no-ri --no-rdoc`
