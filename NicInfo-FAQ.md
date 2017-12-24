@@ -27,3 +27,15 @@ Yes. But you should be careful to have a version of Ruby that is both modern and
 See [the page on installing](Installing) for more information.
 
 Continuous Integration for MacOS is provided by Travis CI, and the latest build can be found [here](https://travis-ci.org/arineng/nicinfo).
+
+### Some queries result in "Errno::ECONNRESET: Connection reset by peer - SSL_connect"
+
+This is usually caused because the version of OpenSSL used by your Ruby does not support TLS 1.2, and the RDAP server refuses to downgrade TLS.
+
+You can try again with the `--try-insecure YES` command line parameter. This tells NicInfo to try the HTTP (not HTTPS) RDAP server if one is provided in the bootstrap.
+
+Alternatively, you can try installing a version of Ruby compiled against a modern version of OpenSSL.
+
+### How do I find the right RDAP server? What is bootstrapping?
+
+NicInfo finds the right RDAP server to query using a process known as bootstrapping ([more info here](RDAP-FAQ)). By default, NicInfo uses the bootstrap files provided by IANA. A set of these files ships with NicInfo, and they can be updated by issuing the command `nicinfo --iana`. As of version 1.3.0, NicInfo will automatically download new bootstrap files upon installation and from time to time.
