@@ -1,4 +1,4 @@
-## master branch (soon to be 1.3.0)
+## 1.3.0
 * Automatic downloading of IANA bootstrap files.
 * The "less" pager is auto-detected and, if present, used instead of "more".
 * Text color schemes added.
