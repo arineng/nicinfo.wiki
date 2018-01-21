@@ -2,9 +2,13 @@
 
 ## As a Ruby Gem
 
-The best way to get NicInfo is as a Ruby gem. To do so, issue the following command: `gem install nicinfo`
+The best way to get NicInfo is as a Ruby gem. To do so, issue the following command: 
 
-The gem install might take a few seconds building documentation, but don't worry. If that waiting is just unbearable, use this command to install without the documentation: `gem install nicinfo --no-ri --no-rdoc`
+`gem install nicinfo`
+
+The gem install might take a few seconds building documentation, but don't worry. If that waiting is just unbearable, use this command to install without the documentation: 
+
+`gem install nicinfo --no-ri --no-rdoc`
 
 Once it is installed, try `nicinfo -h`
 
