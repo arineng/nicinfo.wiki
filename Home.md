@@ -8,7 +8,7 @@ the IETF as a replacement for Whois.
 
 * NicInfo
   * [Installing](Installing)
-  * [General Usage](General-usage)
+  * [General Usage](General-Usage)
   * [Building and Testing](Building-and-Testing)
   * [Version Change Log](CHANGELOG)
   * [FAQ](NicInfo-FAQ)
