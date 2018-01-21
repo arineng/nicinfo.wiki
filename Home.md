@@ -14,4 +14,5 @@ the IETF as a replacement for Whois.
   * [FAQ](NicInfo-FAQ)
 * RDAP
   * [RDAP Information](RDAP-Information)
+  * [Validating RDAP with NicInfo](Validating-RDAP-with-NicInfo)
   * [FAQ](RDAP-FAQ)
