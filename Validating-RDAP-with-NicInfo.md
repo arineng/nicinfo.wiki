@@ -5,7 +5,9 @@ NicInfo uses the `--jcr` command line parameter to invoke JCR validation, which 
 Examples:
 
 Gets information about NIC.br:
+
 `nicinfo -V --jcr standard nic.br`
 
 Finds your current public IP address and looks it up against the appropriate RIR:
+
 `nicinfo -V --jcr strict .`
