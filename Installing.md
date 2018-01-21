@@ -27,7 +27,7 @@ Once you have a correct version of Ruby on your Mac, you can install NicInfo as 
 
 # On Windows
 
-For Windows 10 Pro users, Ruby can be installed using the Linux subsystem. Simply install it with `apt install ruby`. Then installed NicInfo as a gem: `gem install nicinfo`.
+For Windows 10 Pro users, Ruby can be installed using the Linux subsystem. Simply install it with `apt install ruby`. Then installe NicInfo as a gem: `gem install nicinfo`.
 
 Other Windows system may use [RubyInstaller](https://rubyinstaller.org/).
 
