@@ -1,3 +1,6 @@
+## 1.4.0
+* Fixes a gem dependency issue in 1.3.0
+* Adds RDAP Validation via JCR using the --jcr command line parameter
 ## 1.3.0
 * Automatic downloading of IANA bootstrap files.
 * The "less" pager is auto-detected and, if present, used instead of "more".
