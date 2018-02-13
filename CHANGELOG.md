@@ -1,3 +1,5 @@
+## 1.4.1
+* Fixes the --json and --jv features.
 ## 1.4.0
 * Fixes a gem dependency issue in 1.3.0
 * Adds RDAP Validation via JCR using the --jcr command line parameter
