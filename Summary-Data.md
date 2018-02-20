@@ -16,3 +16,16 @@ To make this information easier to obtain, NicInfo has a feature called "summary
     ]
   }
 ~~~
+
+The following properties may be present in the object, depending on the availability of the information from the RDAP query and the type of query conducted.
+
+* `service_operator` - usually the domain name of the RDAP server from where the information was derived. This is obtained from the `self` link of the object returned in the RDAP response.
+* `listed_name` - the name of the registrant of the object if one is given, else the name of the administrative contact, else the name of the technical contact.
+* `listed_country` - the country found in the jCard of the registrant of the object if one is given, else the country of the administrative contact, else the country of the technical contact. For IP network and autnum queries, if no country can be found in the contacts and a country is given in the object, then that country is used.
+* `abuse_email` - the email address of the abuse contact if one is given.
+* `registration_date` - the registration date of the object if one is given.
+* `expiration_date` - the expiration date of the object if one is given.
+* `last_changed_date` - the last changed date of the object if one is given.
+* `CIDRs` - for IP network objects, an array where each element is a CIDR block of IP addresses.
+* `nameservers` - for domain objects, an array containing the ldhName (letters-digits-hyphens) of each nameserver given.
+* `registrar` - for domain objects, the name of the domain registrar if one is given.
