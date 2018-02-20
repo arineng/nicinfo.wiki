@@ -1,7 +1,7 @@
 ## (in development)
 * Caching of RDAP redirects
 * A `--pretty` flag for output of JSON
-* [Summary DAta](Summary-Data)
+* [Summary Data](Summary-Data)
 * Bulk IP lookups
 ## 1.4.1
 * Fixes the --json and --jv features.
