@@ -1,8 +1,7 @@
 ## (in development)
-* Caching of RDAP redirects
-* A `--pretty` flag for output of JSON
-* [Summary Data](Summary-Data)
-* Bulk IP lookups
+* Fixes a bug in how non-conformant responses are handled.
+* Updates the netaddr gem dependency for a security issue.
+* Updates the bootstrap endpoint to https://rdap-bootstrap.arin.net/bootstrap.
 ## 1.4.1
 * Fixes the --json and --jv features.
 ## 1.4.0
