@@ -23,7 +23,9 @@ Follow the instructions [here](Building-and-Testing)
 
 MacOS comes with a version Ruby that is bound to a very old version of OpenSSL, and that old version of OpenSSL will prevent connecting to RDAP servers using TLS 1.2 or higher. To update to a version of Ruby compiled against a viable version of OpenSSL, use the [Mac Homebrew](https://brew.sh/) project: `brew install ruby`.
 
-Once you have a correct version of Ruby on your Mac, you can install NicInfo as a gem: `gem install nicinfo`.
+Once you have a `brew`'s version of Ruby on your Mac, you can install NicInfo as a gem: `/usr/local/opt/ruby/bin/gem install nicinfo`.
+
+After `nicinfo` is installed, find it in one of `GEM PATHS` shown in `/usr/local/opt/ruby/bin/gem environment`, in my case it is under `/usr/local/lib/ruby/gems/3.2.0/`, and I use `/usr/local/lib/ruby/gems/3.2.0/bin/nicinfo --version` to check if it works (it answered `nicinfo 1.5.2`).
 
 # On Windows
 
